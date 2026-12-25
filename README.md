@@ -1,5 +1,10 @@
 ### Hi there 👋
 
+<p>
+  <img src="https://raw.githubusercontent.com/Sehaan-1/Sehaan-1/main/stats/overview.svg" alt="GitHub overview stats" />
+  <img src="https://raw.githubusercontent.com/Sehaan-1/Sehaan-1/main/stats/languages.svg" alt="Most used languages" />
+</p>
+
 CS @ VIT — applied AI, ML engineering, and data science.
 
 - Currently building evaluation-first AI systems: RAG with hybrid retrieval, real-time computer vision, and data products that ship with baselines, metrics, and ablations.
